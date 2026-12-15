@@ -1,111 +1,361 @@
-<h1>Fulin Wu</h1>
-<img src="./pic.jpg" alt="My pic" style="width: 200px; height: 300px;">
-<div>
-    Hi! This is <strong>Fulin Wu</strong>(in Chinese 伍福临) from Huanggang, China.
-    <br>
-    I will become a Master Student in the Department of Computer Science and Engineering at Southern University of Science and Technology (SUSTech) in Shenzhen, China.
-    <br>
-    I am a student in the SUSTech Audio Intelligence Lab.
-    <br>
-    My research interest includes (but is not limited to):
-    <ul>
-        <li>
-            Speech and audio signal processing
-            <ul>
-                <li>
-                    Audio tagging
-                </li>
-                <li>
-                    Sound event detection 
-                </li>
-                <li>
-                    Universal sound separation
-                </li>
-                <li>
-                    Speech separation
-                </li>
-            </ul>
-        </li>
-        <li>
-            Deep learning
-        </li>
-        <li>
-            Artificial intelligence
-        </li>
-    </ul>
-    Email:  12532594 AT mail.sustech.edu.cn
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fulin Wu</title>
+    <style>
+        *,
+        *::before,
+        *::after { box-sizing: border-box; }
 
-<h2>
-    Education
-</h2>
+        :root {
+            --bg: #f6f6f4;
+            --text: #1c1d1f;
+            --muted: #6e7076;
+            --line: #e2e2de;
+            --accent: #8c1d18;
+            --ccf-b: #2b6a9b;
+        }
 
-<div>
-    <ul>
-        <li>
-            M.Sc., Department of Computer Science and Engineering at Southern University of Science and Technology, China, Aug. 2025 ~ 
-        </li>
-        <li>
-            B.Eng., Department of Computer Science and Engineering at Southern University of Science and Technology, China, Aug. 2021 ~ Jul. 2024.
-        </li>
-    </ul>
-</div>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #101112;
+                --text: #e9e9ea;
+                --muted: #9b9ca3;
+                --line: #27292d;
+                --accent: #e08a84;
+                --ccf-b: #7fb3dd;
+            }
+        }
 
-<h2>
-    Publications
-</h2>
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
 
-<ul>
-    <li>
-        [1] F. Wu and Z.-Q. Wang, "REDnet: Recursive Encoder and Decoder for Speech Separation under Unknown Number of Speakers and Variable Number of Microphones",
-         in AAAI Conference on Artificial Intelligence (AAAI), 2027. (CCF A)
-    </li>
-    <li>
-        [2] F. Wu, L. He, S. He, Y. Huang, M. Wang, and Z.-Q. Wang, "A Microphone Padding Approach for Speech Separation with Varying Number of Microphones",
-         in National Conference on Man-Machine Speech Communication (NCMMSC), 2026. (CCF C)
-    </li>
-    <li>
-        [3] S. Song, F. Wu, and Z.-Q. Wang, "ARTT: Augmented Reverberant-Target Training for Unsupervised Monaural Speech Dereverberation",
-         in Interspeech, pp. 7085-7089, 2026. (CCF B)
-    </li>
-    <li>
-        [4] F. Wu and Z.-Q. Wang, "TS-TFGridNet: Extending TF-GridNet for Label-Queried Target Sound Extraction via Embedding Concatenation",
-         in DCASE Challenge, technical report, 2025. [Rank 3rd place in DCASE2025 Challenge Task 4 - Spatial Semantic Segmentation of Sound Scenes]
-    </li>
-</ul>
+        a { color: var(--accent); text-decoration: none; }
 
-<h2>
-    Awards and Honors
-</h2>
-<div>
-    <ul>
-        <li>
-            Outstanding Graduate Thesis of Computer Science Department of Southern University of Science and Technology, July. 2025
-        </li>
+        a:hover,
+        a:focus-visible { text-decoration: underline; }
 
-        <li>
-            Outstanding Graduates of Computer Science Department of Southern University of Science and Technology, July. 2025
-        </li>
+        .page {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 56px 32px 72px;
+            display: grid;
+            grid-template-columns: 264px minmax(0, 1fr);
+            gap: 64px;
+            align-items: start;
+        }
 
-        <li>
-            National Encouragement Scholarship, Sep. 2023 ~ Aug. 2024
-        </li>
+        h2 {
+            margin: 0 0 14px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--line);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
 
-        <li>
-            Second Prize for Outstanding Student Scholarship, Sep. 2023 ~ Aug. 2024
-        </li>
+        .sidebar { position: sticky; top: 40px; }
 
-        <li>
-            Second Prize for Outstanding Student Scholarship, Sep. 2022 ~ Aug. 2023
-        </li>
+        .sidebar section + section,
+        main section + section { margin-top: 38px; }
 
-        <li>
-            Third Prize for Summer Workshop of Computer Sicence Department of National University of Singapore, Jul. 2023
-        </li>
-        
-        <li>
-            Second Prize for Outstanding Freshman Scholarship, Sep. 2021
-        </li>
-    </ul>
-</div>
+        .photo {
+            display: block;
+            width: 100%;
+            max-width: 200px;
+            aspect-ratio: 2 / 3;
+            object-fit: cover;
+            border-radius: 16px;
+        }
 
+        .sidebar h1 {
+            margin: 18px 0 2px;
+            font-size: 30px;
+            line-height: 1.2;
+            letter-spacing: -0.01em;
+        }
+
+        .cn { margin: 0 0 18px; color: var(--muted); font-size: 15px; }
+
+        .contact,
+        .edu,
+        .interests,
+        .pubs,
+        .awards { list-style: none; margin: 0; padding: 0; }
+
+        .contact li { margin-bottom: 6px; font-size: 14.5px; word-break: break-word; }
+
+        .contact li:last-child { margin-bottom: 0; }
+
+        .edu li { margin-bottom: 16px; }
+
+        .edu li:last-child { margin-bottom: 0; }
+
+        .degree { font-size: 15px; font-weight: 600; }
+
+        .school { font-size: 14px; line-height: 1.5; color: var(--muted); }
+
+        .when { font-size: 13px; color: var(--muted); }
+
+        p { margin: 0 0 12px; }
+
+        p:last-child { margin-bottom: 0; }
+
+        .interests > li { margin-bottom: 8px; }
+
+        .interests ul { margin-top: 2px; }
+
+        .interests ul li {
+            position: relative;
+            padding-left: 16px;
+            font-size: 15px;
+            color: var(--muted);
+        }
+
+        .interests ul li::before {
+            content: "\2013";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+
+        .pub {
+            position: relative;
+            padding-left: 2.6em;
+            margin-bottom: 22px;
+            counter-increment: pub;
+        }
+
+        .pub:last-child { margin-bottom: 0; }
+
+        .pub::before {
+            content: "[" counter(pub) "]";
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .pubs { counter-reset: pub; }
+
+        .pub-title { font-weight: 600; line-height: 1.45; }
+
+        .pub-authors,
+        .pub-venue,
+        .pub-note,
+        .pub-links { font-size: 14.5px; color: var(--muted); }
+
+        .pub-authors b { color: var(--text); }
+
+        .pub-note { font-size: 13.5px; font-style: italic; }
+
+        .ccf {
+            display: inline-block;
+            margin-left: 8px;
+            padding: 0 8px;
+            border: 1px solid currentColor;
+            border-radius: 999px;
+            font-size: 11.5px;
+            font-style: normal;
+            letter-spacing: 0.05em;
+            vertical-align: 1.5px;
+        }
+
+        .ccf-a { color: var(--accent); }
+        .ccf-b { color: var(--ccf-b); }
+        .ccf-c { color: var(--muted); }
+
+        .awards li {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 7px 0;
+            border-bottom: 1px dashed var(--line);
+            font-size: 15px;
+        }
+
+        .awards li:last-child { border-bottom: 0; }
+
+        .awards .when {
+            flex: none;
+            padding-top: 2px;
+            font-size: 13.5px;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 880px) {
+            .page {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 40px;
+                padding: 32px 20px 56px;
+            }
+
+            .sidebar { position: static; }
+
+            .photo { max-width: 132px; }
+
+            .sidebar h1 { margin-top: 14px; font-size: 26px; }
+
+            .awards li { flex-direction: column; gap: 0; }
+
+            .awards .when { padding-top: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <aside class="sidebar">
+            <img class="photo" src="./pic.jpg" alt="Fulin Wu">
+            <h1>Fulin Wu</h1>
+            <p class="cn">伍福临 · Huanggang, China</p>
+
+            <section>
+                <h2>Contact</h2>
+                <ul class="contact">
+                    <li>12532594 AT mail.sustech.edu.cn</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Education</h2>
+                <ul class="edu">
+                    <li>
+                        <div class="degree">M.Sc., Computer Science and Engineering</div>
+                        <div class="school">Southern University of Science and Technology, China</div>
+                        <div class="when">Aug. 2025 ~ present</div>
+                    </li>
+                    <li>
+                        <div class="degree">B.Eng., Computer Science and Engineering</div>
+                        <div class="school">Southern University of Science and Technology, China</div>
+                        <div class="when">Aug. 2021 ~ Jul. 2024</div>
+                    </li>
+                </ul>
+            </section>
+        </aside>
+
+        <main>
+            <section>
+                <h2>About</h2>
+                <p>
+                    Hi! This is <strong>Fulin Wu</strong> (in Chinese 伍福临) from Huanggang, China.
+                    I am a Master student in the Department of Computer Science and Engineering at
+                    Southern University of Science and Technology (SUSTech) in Shenzhen, China,
+                    and a student in the SUSTech Audio Intelligence Lab.
+                </p>
+            </section>
+
+            <section>
+                <h2>Research Interests</h2>
+                <ul class="interests">
+                    <li>
+                        Speech and audio signal processing
+                        <ul>
+                            <li>Audio tagging</li>
+                            <li>Sound event detection</li>
+                            <li>Universal sound separation</li>
+                            <li>Speech separation</li>
+                        </ul>
+                    </li>
+                    <li>Deep learning</li>
+                    <li>Artificial intelligence</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Publications</h2>
+                <ol class="pubs">
+                    <li class="pub">
+                        <div class="pub-title">
+                            REDnet: Recursive Encoder and Decoder for Speech Separation under Unknown Number of Speakers and Variable Number of Microphones
+                        </div>
+                        <div class="pub-authors"><b>F. Wu</b> and Z.-Q. Wang</div>
+                        <div class="pub-venue">
+                            In AAAI Conference on Artificial Intelligence (AAAI), 2027.
+                            <span class="ccf ccf-a">CCF A</span>
+                        </div>
+                        <div class="pub-links"><a href="./demos/REDnet_demo/index.html">Sound demo</a></div>
+                    </li>
+                    <li class="pub">
+                        <div class="pub-title">
+                            A Microphone Padding Approach for Speech Separation with Varying Number of Microphones
+                        </div>
+                        <div class="pub-authors">
+                            <b>F. Wu</b>, L. He, S. He, Y. Huang, M. Wang, and Z.-Q. Wang
+                        </div>
+                        <div class="pub-venue">
+                            In National Conference on Man-Machine Speech Communication (NCMMSC), 2026.
+                            <span class="ccf ccf-c">CCF C</span>
+                        </div>
+                    </li>
+                    <li class="pub">
+                        <div class="pub-title">
+                            ARTT: Augmented Reverberant-Target Training for Unsupervised Monaural Speech Dereverberation
+                        </div>
+                        <div class="pub-authors">S. Song, <b>F. Wu</b>, and Z.-Q. Wang</div>
+                        <div class="pub-venue">
+                            In Interspeech, pp. 7085-7089, 2026.
+                            <span class="ccf ccf-b">CCF B</span>
+                        </div>
+                    </li>
+                    <li class="pub">
+                        <div class="pub-title">
+                            TS-TFGridNet: Extending TF-GridNet for Label-Queried Target Sound Extraction via Embedding Concatenation
+                        </div>
+                        <div class="pub-authors"><b>F. Wu</b> and Z.-Q. Wang</div>
+                        <div class="pub-venue">In DCASE Challenge, technical report, 2025.</div>
+                        <div class="pub-note">
+                            Rank 3rd place in DCASE2025 Challenge Task 4 - Spatial Semantic Segmentation of Sound Scenes
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section>
+                <h2>Awards and Honors</h2>
+                <ul class="awards">
+                    <li>
+                        <span>Outstanding Graduate Thesis of Computer Science Department of Southern University of Science and Technology</span>
+                        <span class="when">Jul. 2025</span>
+                    </li>
+                    <li>
+                        <span>Outstanding Graduates of Computer Science Department of Southern University of Science and Technology</span>
+                        <span class="when">Jul. 2025</span>
+                    </li>
+                    <li>
+                        <span>National Encouragement Scholarship</span>
+                        <span class="when">Sep. 2023 ~ Aug. 2024</span>
+                    </li>
+                    <li>
+                        <span>Second Prize for Outstanding Student Scholarship</span>
+                        <span class="when">Sep. 2023 ~ Aug. 2024</span>
+                    </li>
+                    <li>
+                        <span>Second Prize for Outstanding Student Scholarship</span>
+                        <span class="when">Sep. 2022 ~ Aug. 2023</span>
+                    </li>
+                    <li>
+                        <span>Third Prize for Summer Workshop of Computer Science Department of National University of Singapore</span>
+                        <span class="when">Jul. 2023</span>
+                    </li>
+                    <li>
+                        <span>Second Prize for Outstanding Freshman Scholarship</span>
+                        <span class="when">Sep. 2021</span>
+                    </li>
+                </ul>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
